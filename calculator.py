@@ -1,5 +1,4 @@
 def add(x, y):
-    """두 수를 더하는 함수"""
     return x + y
 
 def subtract(x, y):
